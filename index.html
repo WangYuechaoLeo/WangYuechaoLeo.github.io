@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboTech Showcase</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; background-color: #f4f4f9; color: #333; }
+        header { background-color: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.1); padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { margin: 0; color: #1a1a1a; font-size: 1.5em; }
+        nav a { margin-left: 20px; text-decoration: none; color: #555; font-weight: 500; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 20px; }
+        .hero { text-align: center; margin-bottom: 40px; }
+        .hero h2 { font-size: 2.5em; margin-bottom: 10px; }
+        .hero p { font-size: 1.2em; color: #666; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .product-card { background-color: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.3s ease; }
+        .product-card:hover { transform: translateY(-5px); }
+        .product-card img { width: 100%; height: 200px; object-fit: cover; }
+        .product-card-content { padding: 20px; }
+        .product-card h3 { margin-top: 0; font-size: 1.25em; }
+        .product-card p { color: #666; font-size: 0.9em; line-height: 1.5; }
+        .product-card .btn { display: inline-block; margin-top: 15px; padding: 10px 15px; background-color: #007aff; color: #fff; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        footer { text-align: center; padding: 20px; margin-top: 40px; color: #888; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RoboTech Inc.</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="hero">
+            <h2>Our Advanced AI Robots</h2>
+            <p>Innovative solutions for a smarter future.</p>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="ai-team-1.png" alt="AI Robot Model A">
+                <div class="product-card-content">
+                    <h3>Guardian Bot - Model A</h3>
+                    <p>The Guardian Bot offers unparalleled security and surveillance, featuring advanced threat detection and a durable all-terrain chassis.</p>
+                    <a href="#" class="btn">Inquire Now</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="ai-team-2.png" alt="AI Robot Model B">
+                <div class="product-card-content">
+                    <h3>Explorer Bot - Model B</h3>
+                    <p>Designed for exploration and data collection in extreme environments. Equipped with long-range sensors and autonomous navigation.</p>
+                    <a href="#" class="btn">Inquire Now</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="ai-team-3.png" alt="AI Robot Model C">
+                <div class="product-card-content">
+                    <h3>Companion Bot - Model C</h3>
+                    <p>A friendly and intelligent assistant for your home or office. Manages schedules, provides information, and integrates with smart devices.</p>
+                    <a href="#" class="btn">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 RoboTech Inc. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
